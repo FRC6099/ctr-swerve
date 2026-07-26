@@ -1,6 +1,6 @@
 {
-  "robotWidth": 0.9,
-  "robotLength": 0.9,
+  "robotWidth": 0.8763,
+  "robotLength": 1.016,
   "holonomicMode": true,
   "pathFolders": [],
   "autoFolders": [],
@@ -15,7 +15,7 @@
   "driveWheelRadius": 0.0508,
   "driveGearing": 6.75,
   "maxDriveSpeed": 4.73,
-  "driveMotorType": "krakenX60",
+  "driveMotorType": "falcon500",
   "driveCurrentLimit": 60.0,
   "wheelCOF": 1.2,
   "flModuleX": 0.33,
