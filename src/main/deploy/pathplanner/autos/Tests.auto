@@ -7,13 +7,25 @@
         {
           "type": "path",
           "data": {
-            "pathName": "Example Path"
+            "pathName": "MoveForward"
           }
         },
         {
           "type": "wait",
           "data": {
             "waitTime": 1.0
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "MoveLeftAndTurn"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "ReturnBackwards"
           }
         }
       ]
